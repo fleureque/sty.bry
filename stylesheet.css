@@ -21,3 +21,59 @@
   background-color: #edf578;
   color: white;
 }
+
+@font-face {
+    font-family: "Playfair";
+    src: url(fonts/playfair/PlayfairDisplay-Italic.ttf);
+    font-style: italic;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "Playfair";
+    src: url(fonts/playfair/PlayfairDisplay-MediumItalic.ttf);
+    font-style: normal;
+    font-weight: normal;
+}
+
+h1 {
+    font-family: "Playfair";
+    font-weight: normal;
+    font-size: 42px;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "SourceSans";
+    src: url(fonts/source_sans/SourceSans3-Italic.ttf);
+    font-style: italic;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "SourceSans";
+    src: url(fonts/source_sans/SourceSans3-Regular.ttf);
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "SourceSans";
+    src: url(fonts/source_sans/SourceSans3-SemiBold.ttf);
+    font-style: normal;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: "SourceSans";
+    src: url(fonts/source_sans/SourceSans3-SemiBoldItalic.ttf);
+    font-style: italic;
+    font-weight: bold;
+}
+
+p {
+    font-family: "SourceSans";
+    font-weight: normal;
+    font-size: 20px;
+    font-style: normal;
+}
