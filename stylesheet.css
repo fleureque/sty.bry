@@ -1,0 +1,23 @@
+.nav_bar {
+    background-color: brown;
+    position: sticky;
+    top: 0;
+    padding: 1%;
+    overflow: hidden;
+}
+
+.nav_bar a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+}
+
+.nav_bar a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.nav_bar a.current {
+  background-color: #edf578;
+  color: white;
+}
