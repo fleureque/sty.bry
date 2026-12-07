@@ -1,3 +1,7 @@
+body {
+    margin: 0;
+}
+
 .nav_bar {
     background-color: brown;
     position: sticky;
@@ -18,7 +22,7 @@
 }
 
 .nav_bar a.current {
-  background-color: #edf578;
+  background-color: #671d1d;
   color: white;
 }
 
@@ -39,8 +43,10 @@
 h1 {
     font-family: "Playfair";
     font-weight: normal;
-    font-size: 42px;
+    font-size: 72px;
     font-style: italic;
+    padding: 0%;
+    margin: 0%;
 }
 
 @font-face {
@@ -76,4 +82,43 @@ p {
     font-weight: normal;
     font-size: 20px;
     font-style: normal;
+    padding: 0%;
+    margin: 0%;
+}
+
+.gallery {
+    max-width: 100%;
+    width: 100%;
+}
+
+.gallery ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery ul li{
+    opacity: 1;
+}
+
+.introduction {
+    background-color: #ffa896;
+    text-align: center;
+    padding-top: 2%;
+    padding-bottom: 2%;
+}
+
+.introduction h1 {
+    color: #9b1313;
+}
+
+.introduction p {
+    color: #38000a;
+}
+
+.gallery {
+    background-color: rgb(101, 19, 19);
+    padding-bottom: 50%;
+    text-align: right;
+    color: rgb(247, 211, 201);
 }
