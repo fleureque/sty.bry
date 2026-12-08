@@ -3,7 +3,7 @@ body {
 }
 
 .nav_bar {
-    background-color: brown;
+    background-color: rgb(234, 145, 145);
     position: sticky;
     top: 0;
     padding: 1%;
@@ -22,7 +22,6 @@ body {
 }
 
 .nav_bar a.current {
-  background-color: #671d1d;
   color: white;
 }
 
@@ -96,26 +95,26 @@ p {
 }
 
 
-
-
 .row{
     display: block;
     opacity: 1;
     overflow: hidden;
     position: relative;
+    padding-bottom: 1%;
 }
 
+
 .introduction {
-    background-color: #ffa896;
+    background-color: #000000;
     text-align: center;
     padding-top: 2%;
-    padding-bottom: 2%;
+    padding-bottom: 4%;
 }
 
 .introduction h1 {
-    color: #9b1313;
+    color: #ffa896;
 }
 
 .introduction p {
-    color: #38000a;
+    color: rgb(247, 211, 201);
 }
