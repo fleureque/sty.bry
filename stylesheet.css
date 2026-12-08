@@ -96,7 +96,7 @@ p {
 
 
 .row{
-    display: block;
+    display: grid;
     opacity: 1;
     overflow: hidden;
     position: relative;
