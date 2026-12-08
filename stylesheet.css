@@ -3,7 +3,8 @@ body {
 }
 
 a {
-    color:#ffa896
+    color:#ffa896;
+    font-family: SourceSans;
 }
 
 .nav_bar {
@@ -136,9 +137,17 @@ p {
 }
 
 .games {
-    padding-top: 5%;
     padding-bottom: 5%;
     text-align: center;
-    background-color: #ffa896;
-    color:rgb(26, 0, 0);
+    background-color: #000000;
+    color:rgb(254, 148, 148);
+}
+
+.games h1{
+    font-size: 45px;
+}
+
+.projects_hero {
+    background-color: rgb(0, 0, 0);
+    color: rgb(243, 206, 206);
 }
