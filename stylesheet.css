@@ -89,16 +89,20 @@ p {
 .gallery {
     max-width: 100%;
     width: 100%;
+    background-color: rgb(26, 0, 0);
+    padding-bottom: 50%;
+    text-align: right;
+    color: rgb(247, 211, 201);
 }
 
-.gallery ul {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
 
-.gallery ul li{
+
+
+.row{
+    display: block;
     opacity: 1;
+    overflow: hidden;
+    position: relative;
 }
 
 .introduction {
@@ -114,11 +118,4 @@ p {
 
 .introduction p {
     color: #38000a;
-}
-
-.gallery {
-    background-color: rgb(101, 19, 19);
-    padding-bottom: 50%;
-    text-align: right;
-    color: rgb(247, 211, 201);
 }
