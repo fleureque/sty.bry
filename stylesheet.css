@@ -140,7 +140,7 @@ p {
     padding-bottom: 5%;
     text-align: center;
     background-color: #000000;
-    color:rgb(254, 148, 148);
+    color:rgb(255, 201, 201);
 }
 
 .games h1{
@@ -150,4 +150,18 @@ p {
 .projects_hero {
     background-color: rgb(0, 0, 0);
     color: rgb(243, 206, 206);
+    padding-left: 2%;
+}
+
+.entry_container_1 {
+    display: grid;
+    grid-template-columns: 10% 50% 40%;
+}
+
+ul {
+    text-align: left;
+    font-family: "SourceSans";
+    font-weight: normal;
+    font-size: 19px;
+    font-style: normal;
 }
