@@ -5,6 +5,7 @@ body {
 a {
     color:#ffa896;
     font-family: SourceSans;
+    font-size: 25px;
 }
 
 .nav_bar {
@@ -17,7 +18,7 @@ a {
 
 .nav_bar a {
   float: left;
-  color: rgb(113, 23, 23);
+  color: rgb(68, 14, 14);
   text-align: center;
   padding: 1%;
 }
@@ -28,7 +29,7 @@ a {
 }
 
 .nav_bar a.current {
-  color: #fb0032;
+  color: #85001b;
 }
 
 @font-face {
@@ -168,4 +169,18 @@ ul {
     font-weight: normal;
     font-size: 19px;
     font-style: normal;
+}
+
+.music_intro {
+    padding-top: 5%;
+    padding-bottom: 5%;
+    text-align: center;
+    background-color: #000000;
+    color:rgb(255, 201, 201);
+}
+
+.music_entry {
+    background-color: #fd9999;
+    color:#000;
+    padding: 5%;
 }
