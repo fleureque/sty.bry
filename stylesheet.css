@@ -55,6 +55,15 @@ h1 {
     margin: 0%;
 }
 
+h3 {
+    font-family: "SourceSans";
+    font-size: 17px;
+    font-style: italic;
+    padding: 0%;
+    margin: 0%;
+    opacity: 60%;
+}
+
 @font-face {
     font-family: "SourceSans";
     src: url(fonts/source_sans/SourceSans3-Italic.ttf);
