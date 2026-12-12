@@ -120,19 +120,28 @@ p {
 }
 
 
-.introduction {
+.introduction, .tos {
     background-color: #000000;
     text-align: center;
     padding-top: 2%;
     padding-bottom: 4%;
 }
 
-.introduction h1 {
+.introduction, .tos h1 {
     color: #ff96ad;
 }
 
 .introduction p {
     color: rgb(247, 211, 201);
+}
+
+.tos li {
+    color: rgb(247, 211, 201);
+    font-family: "SourceSans";
+    font-size: 20px;
+    padding-left: 1%;
+    padding-right: 1%;
+    padding-bottom: 0.3%;
 }
 
 .contact_me, .softwares {
